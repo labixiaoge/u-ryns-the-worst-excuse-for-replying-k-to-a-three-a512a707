@@ -1,6 +1,7 @@
 // The Worst Excuse for Replying k to a Three-Paragraph Message
 // Writes one single-line excuse (<= 280 chars) to /output/entry.txt.
 // Deterministic: same bytes on every run. No network, no input, no secrets.
+// Revised once: header comment expanded; program output unchanged.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
